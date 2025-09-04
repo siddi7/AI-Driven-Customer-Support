@@ -1,0 +1,14 @@
+langchain
+langchain-community
+faiss-cpu
+ollama
+transformers
+scikit-learn
+fastapi
+uvicorn
+streamlit
+pandas
+pydantic
+python-multipart
+pytest
+pytest-asyncio
